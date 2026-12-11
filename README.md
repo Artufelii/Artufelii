@@ -21,7 +21,7 @@ I build web and desktop products end to end: TypeScript/React on the front end, 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[pe-inspect](https://github.com/Artufelii/pe-inspect)** | Dependency-free PE32/PE32+ parser with section entropy, bounds-checked parsing, 11 tests and CI | Rust |
+| **[pe-inspect](https://github.com/Artufelii/pe-inspect)** | Dependency-free PE32/PE32+ parser with section entropy, bounds-checked parsing, 12 tests and CI | Rust |
 | **[Roots Inmobiliaria](https://github.com/Artufelii/inmobiliaria_app)** · [demo](http://187.237.251.119/) | Real-estate platform with public listings and an admin dashboard: granular RBAC, lead pipeline, visit analytics and moderated testimonials | Laravel 12 · React 19 · MySQL |
 | **[Operativo](https://github.com/Artufelii/operativo_app)** | Cross-platform desktop app for internal operations: reports, staff and department management, printing and role-based access | Tauri 2 · Rust · React · MySQL |
 | **[Censos](https://github.com/Artufelii/censos-api)** · [demo](http://arturoalvarez.servehalflife.com:8084/) | Municipal business census system with JWT auth and a SPA served by the API | Rust · Rocket · React · MySQL |
