@@ -22,12 +22,14 @@ I build web and desktop products end to end: TypeScript/React on the front end, 
 | Project | What it is | Stack |
 |---|---|---|
 | **[pe-inspect](https://github.com/Artufelii/pe-inspect)** | Dependency-free PE32/PE32+ parser with section entropy, bounds-checked parsing, 11 tests and CI | Rust |
-| **Roots Inmobiliaria** | Real-estate platform with public listings and an admin dashboard with granular RBAC, lead pipeline and analytics | Laravel 12 · React 19 · MySQL |
-| **Operativo** | Cross-platform desktop app for internal operations: reports, printing and role-based access | Tauri 2 · Rust · React · MySQL |
-| **Censos** | Municipal business census system with JWT auth and a SPA served by the API | Rust · Rocket · React · MySQL |
-| **El Rincón** | Restaurant management with real-time orders, tables and ticket printing | Next.js · MongoDB · Socket.IO |
+| **[Roots Inmobiliaria](https://github.com/Artufelii/inmobiliaria_app)** · [demo](http://187.237.251.119/) | Real-estate platform with public listings and an admin dashboard: granular RBAC, lead pipeline, visit analytics and moderated testimonials | Laravel 12 · React 19 · MySQL |
+| **[Operativo](https://github.com/Artufelii/operativo_app)** | Cross-platform desktop app for internal operations: reports, staff and department management, printing and role-based access | Tauri 2 · Rust · React · MySQL |
+| **[Censos](https://github.com/Artufelii/censos-api)** · [demo](http://arturoalvarez.servehalflife.com:8084/) | Municipal business census system with JWT auth and a SPA served by the API | Rust · Rocket · React · MySQL |
+| **[El Rincón](https://github.com/Artufelii/restaurante-web)** · [demo](http://arturoalvarez.servehalflife.com:8083/) | Restaurant management with real-time orders, tables, payments and ticket printing | Next.js · MongoDB · Socket.IO |
+| **[Farmacia Jesús](https://github.com/Artufelii/farmaciajesus-api)** · [demo](http://arturoalvarez.servehalflife.com:8082/) | Pharmacy catalog, price quotes, customer requests and an admin panel | Flask · React · MongoDB |
+| **[Tu Hogar a Un Clic](https://github.com/Artufelii/tuhogaraunclic)** · [demo](http://arturoalvarez.servehalflife.com:8081/) | Real-estate listings with map search and an admin panel for properties and inquiries | React · Express · MongoDB |
 
-> Client projects are private. Walkthroughs and demo videos are available on request.
+> Fragmods (custom console controllers, Node.js + MongoDB) is a professional project; its source is private. The rest of the code above is public.
 
 ---
 
